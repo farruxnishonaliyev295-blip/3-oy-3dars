@@ -1,0 +1,13 @@
+import{ Router } from "express"
+import usersController from "../controllers/users.controller.js"
+import validation from "../middleware/validation.js"
+const router =Router()
+
+router
+    .post("/api/register", validation.register, usersController.register)
+    // .post("/api/login", validation, usersController.login)
+
+    // .get("/api/users", usersController.getAllUsers)
+
+
+export default router
